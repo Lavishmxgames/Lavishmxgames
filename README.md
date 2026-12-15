@@ -21,6 +21,13 @@
 
 <p align="center">
 <picture>
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/stats.svg" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/stats-m.svg" width="100%" alt="GitHub stats: 9 repositories, 414 commits; top languages TypeScript 42.1%, Jupyter Notebook 33.5%, JavaScript 8.3%, Python 7.9%, PLpgSQL 5.2%, TeX 1.8%, Other 1.2%" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
   <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/stack.svg" />
   <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/stack-m.svg" width="100%" alt="Stack: Big Data &amp; Databases: Apache Spark, Hadoop / HDFS, Scala, Python, SQL, Cassandra, MongoDB, DynamoDB; Cloud: AWS, EC2, S3, EMR, Lambda, EFS, CloudFormation; ML &amp; Visualization: Keras / CNNs, Clustering, Plotly, Matplotlib, Seaborn, D3.js; Engineering &amp; QA: TypeScript, Playwright, Java, Selenium, RestAssured, Postman, Jenkins, GitHub Actions, Docker, Git" />
 </picture>
