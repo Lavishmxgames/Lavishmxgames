@@ -14,8 +14,8 @@
 
 <p align="center">
 <picture>
-  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/glance.svg" />
-  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/glance-m.svg" width="100%" alt="At a glance: 4+ yrs in test automation; ~99.5% validation accuracy, MNIST CNN (MSc project); MSc Big Data &amp; Analytics, Universidad Europea" />
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/achievements.svg" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/achievements-m.svg" width="100%" alt="Achievements unlocked: Master's complete, Big Data &amp; Analytics, Universidad Europea; Engineer, Mechatronics Engineering, Tecnológico de Monterrey; SDET since 2022, 4+ years automating tests across web and backend; Neural net trained, CNN for MNIST digits, ~99.5% validation accuracy (MSc); Cloud designer, Hadoop IoT solution and AWS migration strategy (MSc); Streamer, Years of live streaming on Twitch, YouTube and Bigo Live" />
 </picture>
 </p>
 
