@@ -59,7 +59,7 @@
 <p align="center">
 <picture>
   <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/streaming.svg" />
-  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/streaming-m.svg" width="100%" alt="Side quest: Streaming. Years ago I streamed on Twitch and YouTube as Lavishmxgames. Now I'm thinking about getting back into gaming. Platforms: Twitch and YouTube." />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/streaming-m.svg" width="100%" alt="Side quest: Streaming. Years ago I streamed on Twitch and YouTube as Lavishmxgames. Now I'm thinking about getting back into gaming. The community already hangs out on Discord. Platforms: Twitch and YouTube." />
 </picture>
 </p>
 
