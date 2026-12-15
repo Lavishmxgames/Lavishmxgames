@@ -70,6 +70,7 @@
 <a href="https://www.youtube.com/lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-youtube.svg" height="44" alt="YouTube" /></a>
 <a href="https://www.tiktok.com/@lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-tiktok.svg" height="44" alt="TikTok" /></a>
 <a href="https://www.facebook.com/lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-facebook.svg" height="44" alt="Facebook" /></a>
+<a href="https://discord.gg/MAwk36UwRj"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-discord.svg" height="44" alt="Discord" /></a>
 </p>
 
-<p align="center"><a href="https://www.linkedin.com/in/jesusbaezaanguiano">LinkedIn</a> · <a href="https://instagram.com/lavishmxgames">Instagram</a> · <a href="https://www.twitch.tv/lavishmxgames">Twitch</a> · <a href="https://www.youtube.com/lavishmxgames">YouTube</a> · <a href="https://www.tiktok.com/@lavishmxgames">TikTok</a> · <a href="https://www.facebook.com/lavishmxgames">Facebook</a> · <a href="https://github.com/Lavishmxgames?tab=repositories">All repositories</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/jesusbaezaanguiano">LinkedIn</a> · <a href="https://instagram.com/lavishmxgames">Instagram</a> · <a href="https://www.twitch.tv/lavishmxgames">Twitch</a> · <a href="https://www.youtube.com/lavishmxgames">YouTube</a> · <a href="https://www.tiktok.com/@lavishmxgames">TikTok</a> · <a href="https://www.facebook.com/lavishmxgames">Facebook</a> · <a href="https://discord.gg/MAwk36UwRj">Discord</a> · <a href="https://github.com/Lavishmxgames?tab=repositories">All repositories</a></p>
