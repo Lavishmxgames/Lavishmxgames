@@ -57,6 +57,13 @@
 </p>
 
 <p align="center">
+<picture>
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/streaming.svg" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/streaming-m.svg" width="100%" alt="Side quest: Streaming. Years ago I streamed on Twitch, YouTube and Bigo Live as Lavishmxgames. New content is on its way. Platforms: Twitch, YouTube, Bigo Live." />
+</picture>
+</p>
+
+<p align="center">
 <a href="https://www.linkedin.com/in/jesusbaezaanguiano"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-linkedin.svg" height="52" alt="LinkedIn" /></a>
 <a href="https://instagram.com/lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-instagram.svg" height="52" alt="Instagram" /></a>
 </p>
