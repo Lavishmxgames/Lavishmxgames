@@ -1,6 +1,6 @@
 {
   "repos": 9,
-  "commits": 422,
+  "commits": 423,
   "languages": [
     [
       "TypeScript",
@@ -16,7 +16,7 @@
     ],
     [
       "Python",
-      7.9
+      8.0
     ],
     [
       "PLpgSQL",
@@ -28,7 +28,7 @@
     ],
     [
       "Other",
-      1.2
+      1.1
     ]
   ]
 }
