@@ -1,0 +1,34 @@
+{
+  "repos": 9,
+  "commits": 422,
+  "languages": [
+    [
+      "TypeScript",
+      42.1
+    ],
+    [
+      "Jupyter Notebook",
+      33.5
+    ],
+    [
+      "JavaScript",
+      8.3
+    ],
+    [
+      "Python",
+      7.9
+    ],
+    [
+      "PLpgSQL",
+      5.2
+    ],
+    [
+      "TeX",
+      1.8
+    ],
+    [
+      "Other",
+      1.2
+    ]
+  ]
+}
