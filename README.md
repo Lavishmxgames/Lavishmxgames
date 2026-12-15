@@ -1,0 +1,57 @@
+<p align="center">
+<picture>
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/hero.svg" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/hero-m.svg" width="100%" alt="Jesús Baeza (@Lavishmxgames): SDET II · MSc Big Data &amp; Analytics. I write tests that catch bugs early and pipelines that move data well." />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/about.svg" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/about-m.svg" width="100%" alt="About: Engineer with 4+ years building automated validation and CI/CD pipelines in enterprise software, now specializing in Big Data. A quality-first approach to data: payload and API validation, reproducible pipelines and test automation applied to data workflows." />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/glance.svg" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/glance-m.svg" width="100%" alt="At a glance: 4+ yrs in test automation; ~99.5% validation accuracy, MNIST CNN (MSc project); MSc Big Data &amp; Analytics, Universidad Europea" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/stack.svg" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/stack-m.svg" width="100%" alt="Stack: Big Data &amp; Databases: Apache Spark, Hadoop / HDFS, Scala, Python, SQL, Cassandra, MongoDB, DynamoDB; Cloud: AWS, EC2, S3, EMR, Lambda, EFS, CloudFormation; ML &amp; Visualization: Keras / CNNs, Clustering, Plotly, Matplotlib, Seaborn, D3.js; Engineering &amp; QA: TypeScript, Playwright, Java, Selenium, RestAssured, Postman, Jenkins, GitHub Actions, Docker, Git" />
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/projects.svg" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/projects-m.svg" width="100%" alt="MSc projects: Distributed processing: Batch jobs with Apache Spark (Scala) on Twitter and YellowCab taxi datasets, computing aggregate statistics on a Hadoop environment. Architecture design: Hadoop-based IoT predictive-maintenance solution and an AWS migration strategy (EC2, S3, EMR, Lambda, DynamoDB, CloudFormation); sized Cassandra clusters and modeled query-driven NoSQL schemas. Machine learning: CNN for MNIST digit recognition (~99.5% validation accuracy), clustering-based customer segmentation and hyperparameter searches. Data visualization &amp; storytelling: Interactive and geospatial visualizations (Plotly, D3.js) and data-storytelling analyses of the video game market and eSports earnings datasets." />
+</picture>
+</p>
+
+<p align="center">
+<a href="https://github.com/Lavishmxgames/sixsigma-blackbelt-agent">
+<picture>
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/repo.svg" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/repo-m.svg" width="100%" alt="Featured on GitHub: sixsigma-blackbelt-agent. Six Sigma Black Belt agent for Green Belts: tollgate reviews, audits and DMAIC/DMADV coaching, with tested statistics." />
+</picture>
+</a>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/education.svg" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/education-m.svg" width="100%" alt="Education: Master's Degree in Big Data &amp; Analytics, Universidad Europea · 2025 – 2026; Bachelor's Degree in Mechatronics Engineering, Tecnológico de Monterrey · 2016 – 2022" />
+</picture>
+</p>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/jesusbaezaanguiano"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-linkedin.svg" height="52" alt="LinkedIn" /></a>
+<a href="https://instagram.com/lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-instagram.svg" height="52" alt="Instagram" /></a>
+</p>
+
+<p align="center"><a href="https://www.linkedin.com/in/jesusbaezaanguiano">LinkedIn</a> · <a href="https://instagram.com/lavishmxgames">Instagram</a> · <a href="https://github.com/Lavishmxgames?tab=repositories">All repositories</a></p>
