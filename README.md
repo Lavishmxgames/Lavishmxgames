@@ -15,7 +15,7 @@
 <p align="center">
 <picture>
   <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/achievements.svg" />
-  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/achievements-m.svg" width="100%" alt="Achievements unlocked: Master's complete, Big Data &amp; Analytics, Universidad Europea; Engineer, Mechatronics Engineering, Tecnológico de Monterrey; SDET since 2022, 4+ years automating tests across web and backend; Neural net trained, CNN for MNIST digits, ~99.5% validation accuracy (MSc); Cloud designer, Hadoop IoT solution and AWS migration strategy (MSc); Streamer, Years of live streaming on Twitch, YouTube and Bigo Live" />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/achievements-m.svg" width="100%" alt="Achievements unlocked: Master's complete, Big Data &amp; Analytics, Universidad Europea; Engineer, Mechatronics Engineering, Tecnológico de Monterrey; SDET since 2022, 4+ years automating tests across web and backend; Neural net trained, CNN for MNIST digits, ~99.5% validation accuracy (MSc); Cloud designer, Hadoop IoT solution and AWS migration strategy (MSc); Streamer, Years of live streaming on Twitch and YouTube" />
 </picture>
 </p>
 
@@ -59,13 +59,17 @@
 <p align="center">
 <picture>
   <source media="(min-width: 700px)" srcset="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/streaming.svg" />
-  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/streaming-m.svg" width="100%" alt="Side quest: Streaming. Years ago I streamed on Twitch, YouTube and Bigo Live as Lavishmxgames. New content is on its way. Platforms: Twitch, YouTube, Bigo Live." />
+  <img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/streaming-m.svg" width="100%" alt="Side quest: Streaming. Years ago I streamed on Twitch and YouTube as Lavishmxgames. Now I'm thinking about getting back into gaming. Platforms: Twitch and YouTube." />
 </picture>
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/jesusbaezaanguiano"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-linkedin.svg" height="52" alt="LinkedIn" /></a>
-<a href="https://instagram.com/lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-instagram.svg" height="52" alt="Instagram" /></a>
+<a href="https://www.linkedin.com/in/jesusbaezaanguiano"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+<a href="https://instagram.com/lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-instagram.svg" height="44" alt="Instagram" /></a>
+<a href="https://www.twitch.tv/lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-twitch.svg" height="44" alt="Twitch" /></a>
+<a href="https://www.youtube.com/lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-youtube.svg" height="44" alt="YouTube" /></a>
+<a href="https://www.tiktok.com/@lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-tiktok.svg" height="44" alt="TikTok" /></a>
+<a href="https://www.facebook.com/lavishmxgames"><img src="https://raw.githubusercontent.com/Lavishmxgames/Lavishmxgames/main/assets/btn-facebook.svg" height="44" alt="Facebook" /></a>
 </p>
 
-<p align="center"><a href="https://www.linkedin.com/in/jesusbaezaanguiano">LinkedIn</a> · <a href="https://instagram.com/lavishmxgames">Instagram</a> · <a href="https://github.com/Lavishmxgames?tab=repositories">All repositories</a></p>
+<p align="center"><a href="https://www.linkedin.com/in/jesusbaezaanguiano">LinkedIn</a> · <a href="https://instagram.com/lavishmxgames">Instagram</a> · <a href="https://www.twitch.tv/lavishmxgames">Twitch</a> · <a href="https://www.youtube.com/lavishmxgames">YouTube</a> · <a href="https://www.tiktok.com/@lavishmxgames">TikTok</a> · <a href="https://www.facebook.com/lavishmxgames">Facebook</a> · <a href="https://github.com/Lavishmxgames?tab=repositories">All repositories</a></p>
