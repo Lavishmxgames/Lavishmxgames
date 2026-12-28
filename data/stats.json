@@ -1,10 +1,10 @@
 {
   "repos": 11,
-  "commits": 774,
+  "commits": 783,
   "languages": [
     [
       "TypeScript",
-      56.7
+      56.8
     ],
     [
       "Jupyter Notebook",
@@ -28,7 +28,7 @@
     ],
     [
       "Other",
-      0.9
+      0.8
     ]
   ]
 }
